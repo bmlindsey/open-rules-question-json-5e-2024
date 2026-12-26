@@ -5,6 +5,7 @@
 The first version of the format, for fifth edition (2024). It includes:
 
 - a [guide to the format](SPECIFICATION.md)
+- a [guide to using it with the two related formats](WORKING_TOGETHER.md)
 - schemas for questions, and for the bindings files that say where other files are
 - a checker that finds missing parts, math mistakes and broken links
 - ten example questions

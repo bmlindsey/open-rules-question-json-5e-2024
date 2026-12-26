@@ -91,6 +91,7 @@ The last column says whether the learner may see the field before the answer is 
 - **Every id is text**, even one that looks like a number, so it needs quotation marks. `"1042"` and `"01042"` are two different ids, and `1042` without quotation marks is not allowed. Apps must never convert an id.
 - Capital letters matter. Two ids are the same only if every character matches.
 - A question keeps its `id` when it is corrected, and its `revision` goes up by one. A different question needs a new id. Never reuse the id of a question that was removed.
+- Ids in other files, such as a rule in a reference corpus, may change before those files reach version 1.0.0. When one does, update the question to the new id and raise its `revision` by one. The question keeps its own `id`.
 - Two things of the same kind cannot share an id, but a fact and a roll can. Calculations and overrides must each have an id that is unique in the whole question. Dice need an id that is unique within their roll. Citations and quotations need one that is unique within their explanation.
 
 **Game words.** The lists of 5e words in this guide are complete, so the checker can catch a misspelled word. Where the schema allows it, you can use an added word for something that is not on a list. A reader that does not know an added word should show the text beside it.
