@@ -104,6 +104,7 @@ python scripts/validate.py --learner-view examples/archive-door.json
 | File or folder | What it is |
 | --- | --- |
 | [`SPECIFICATION.md`](SPECIFICATION.md) | The full guide to the format |
+| [`WORKING_TOGETHER.md`](WORKING_TOGETHER.md) | How this format works with the two related ones |
 | [`examples/`](examples) | Ten sample questions, and the files they use |
 | [`schemas/0.1.0/`](schemas/0.1.0) | The format's structure in JSON Schema, for editors and apps |
 | [`scripts/`](scripts) | The checker, and a tool that compares this format with the two related ones |
@@ -117,6 +118,8 @@ These two formats work with this one, but you do not need them:
 
 - [Open Character JSON](https://github.com/bmlindsey/open-character-json-5e-2024) is for characters. A question can use numbers from a character file.
 - [Open Rules Reference JSON](https://github.com/bmlindsey/open-rules-reference-json-5e-2024) lists where each rule is printed. A question can link to an entry in that list.
+
+[How the three formats work together](WORKING_TOGETHER.md) explains the connections with a full example.
 
 ## License
 
