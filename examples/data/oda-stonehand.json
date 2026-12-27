@@ -5,11 +5,8 @@
   "ruleset": "5e-2024",
   "id": "6c1de0a4-52a5-4c0e-9a55-0d4c1c1a7e01",
   "sources": {
-    "srd-5.2": {
-      "name": "System Reference Document 5.2.1",
-      "version": "5.2.1",
-      "url": "https://www.dndbeyond.com/srd",
-      "license": "CC-BY-4.0",
+    "5e-2024": {
+      "name": "Core Rulebooks (2024)",
       "ruleset": "5e-2024"
     }
   },
