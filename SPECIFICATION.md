@@ -100,11 +100,11 @@ The last column says whether the learner may see the field before the answer is 
 
 | In this format | Content id in the other two |
 | --- | --- |
-| A condition, such as `prone` | `srd-5.2:condition/prone` |
-| A damage type, such as `fire` | `srd-5.2:damage-type/fire` |
-| A skill, such as `sleight-of-hand` | `srd-5.2:skill/sleight-of-hand` |
+| A condition, such as `prone` | `5e-2024:condition/prone` |
+| A damage type, such as `fire` | `5e-2024:damage-type/fire` |
+| A skill, such as `sleight-of-hand` | `5e-2024:skill/sleight-of-hand` |
 
-So write `prone`, never `srd-5.2:condition/prone`. Abilities have the same names here and in OCJSON.
+So write `prone`, never `5e-2024:condition/prone`. Abilities have the same names here and in OCJSON.
 
 ## 4. Outside records
 
@@ -291,6 +291,8 @@ A citation says where a rule is printed:
 **Give only page numbers that someone has looked up in the book.** Leave the page out if you are not sure. Never guess.
 
 **Linking to a rules list.** `ref` names the rule in a rules list such as ORRJSON, and `citationId` names one of the printed places listed there. A citation needs a `book`, a `ref` or both. If it has both, they must be about the same rule.
+
+**A rule's id does not show which book is cited.** `5e-2024` in an id means only that the rule belongs to the 2024 core rules. The `book` field names the book. For example, a citation can point to `5e-2024:rule/ability-check` and have `phb-2024` as its `book`.
 
 When you use a `citationId`, any `book`, `chapter`, `heading`, `entry` and pages that you write beside it must match the list. Capital letters, spacing and the style of quotation marks may differ.
 
@@ -526,5 +528,7 @@ The version of the format, the `revision` of a question and the version of a col
 The guide, schemas, tools and original examples are under the [MIT License](LICENSE). They contain no rules text. They use names and basic numbers of game concepts, as credited in [`NOTICE.md`](NOTICE.md), and give headings and page numbers of books.
 
 This license does not cover the questions that people write with the format, or the books that they cite. If you publish questions, you choose their license, and you need permission for anything you copy.
+
+**Use your own words.** Scenarios, rulings and explanations should be original writing. State only as much of a rule as the ruling needs, and cite the page where the reader can find the rule. Neither an id nor a citation gives permission to quote.
 
 This section is not legal advice.

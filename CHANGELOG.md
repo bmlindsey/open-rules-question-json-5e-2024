@@ -19,3 +19,9 @@ With this version, a question can:
 - use numbers from a character file or another file
 - give results such as a hit, a failed save, damage, or a roll with Advantage or Disadvantage
 - include homebrew abilities, skills, conditions and books
+
+### Changes to the draft
+
+- Ids from the 2024 core rules now have one prefix, `5e-2024:`. It replaces `srd-5.2:`, `phb-2024:`, `dmg-2024:` and `mm-2024:`. For example, `srd-5.2:rule/ability-check` is now `5e-2024:rule/ability-check`. If your questions, characters or rules lists use the old ids, change the prefix and leave the rest of the id as it is.
+- The book codes in citations, such as `phb-2024`, stay the same.
+- The guide now recommends writing questions in your own words.

@@ -10,12 +10,12 @@
   "license": "MIT",
   "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
   "sources": {
-    "srd-5.2.1": {"name": "System Reference Document 5.2.1", "medium": "pdf", "prefix": "srd-5.2", "license": "CC-BY-4.0", "url": "https://www.dndbeyond.com/srd"},
-    "phb-2024": {"name": "Player's Handbook (2024)", "medium": "print", "prefix": "phb-2024", "published": 2024}
+    "srd-5.2.1": {"name": "System Reference Document 5.2.1", "medium": "pdf", "prefix": "5e-2024", "license": "CC-BY-4.0", "url": "https://www.dndbeyond.com/srd"},
+    "phb-2024": {"name": "Player's Handbook (2024)", "medium": "print", "prefix": "5e-2024", "published": 2024}
   },
   "concepts": [
     {
-      "id": "srd-5.2:rule/ability-check",
+      "id": "5e-2024:rule/ability-check",
       "name": "Ability Check",
       "citations": [
         {"id": "phb-glossary", "locator": {"book": "phb-2024", "chapter": "Rules Glossary", "heading": "Ability Check", "page": 360}},
@@ -24,7 +24,7 @@
       ]
     },
     {
-      "id": "srd-5.2:rule/difficulty-class",
+      "id": "5e-2024:rule/difficulty-class",
       "name": "Difficulty Class",
       "citations": [
         {"id": "phb-glossary", "locator": {"book": "phb-2024", "chapter": "Rules Glossary", "heading": "Difficulty Class", "page": 366}},

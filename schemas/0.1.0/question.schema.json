@@ -61,8 +61,8 @@
       "pattern": "^[a-z0-9]+(?:[.-][a-z0-9]+)*:[a-z0-9]+(?:-[a-z0-9]+)*(?:/[a-z0-9]+(?:-[a-z0-9]+)*)*$"
     },
     "addedTerm": {
-      "description": "A word for something that the list beside it does not have. The SRD prefix is refused, because the list already has every SRD word.",
-      "allOf": [{"$ref": "#/$defs/term"}, {"not": {"pattern": "^srd-5\\.2:"}}]
+      "description": "A word for something that the list beside it does not have. The prefix 5e-2024 is refused, because the list already has every word from the core rules.",
+      "allOf": [{"$ref": "#/$defs/term"}, {"not": {"pattern": "^5e-2024:"}}]
     },
     "recordKey": {
       "description": "The key of an entry in a character record, such as a resource or a weapon, exactly as the record writes it.",
