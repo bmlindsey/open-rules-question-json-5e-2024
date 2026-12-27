@@ -4,7 +4,7 @@
   "schemaVersion": "0.1.0",
   "ruleset": "5e-2024",
   "id": "1042",
-  "revision": 1,
+  "revision": 2,
   "title": "The stuck gate",
   "scenario": "Oda tries to force a stuck gate open. The DM calls for a DC 16 Strength (Athletics) check. Oda is proficient in Athletics, and nothing else affects the check.",
   "prompt": "Oda rolls the die shown. Does the gate open? Explain how you reached the total.",
@@ -37,7 +37,7 @@
             "chapter": "Playing the Game",
             "heading": "Ability Checks",
             "page": 10,
-            "ref": {"collection": "rules", "id": "srd-5.2:rule/ability-check"},
+            "ref": {"collection": "rules", "id": "5e-2024:rule/ability-check"},
             "citationId": "phb-play"
           },
           {"id": "proficiency", "role": "governing", "book": "phb-2024", "chapter": "Playing the Game", "heading": "Proficiency", "page": 13}

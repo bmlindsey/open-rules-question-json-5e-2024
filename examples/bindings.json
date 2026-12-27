@@ -12,7 +12,7 @@
         {
           "id": "6c1de0a4-52a5-4c0e-9a55-0d4c1c1a7e01",
           "path": "data/oda-stonehand.json",
-          "sha256": "c83e50327e24dd8bf980b4a788992565aa35cb94d5c1b96cfec6c467991fdf6a"
+          "sha256": "4d5fa62176a58c958950e78ef204df6a46667af5e681e2d8eb1c42ee28491af8"
         }
       ],
       "idPointer": "/id"
@@ -29,9 +29,9 @@
       "name": "rules",
       "format": "orrjson",
       "schemaVersion": "0.1.0",
-      "version": "0.1.0-draft.1",
+      "version": "0.1.0-draft.2",
       "license": "MIT",
-      "file": {"path": "data/rules.json", "sha256": "8e290687d05c70ac8a48349af392b4ce4b71584fed09505f479e17032ddf453e", "pointer": "/concepts"},
+      "file": {"path": "data/rules.json", "sha256": "5b5a4a8d16cdd038e1e66eed8e2b77601d08324e4a7fa29e2bb84973e10322a8", "pointer": "/concepts"},
       "idPointer": "/id",
       "citations": {"pointer": "/citations", "idPointer": "/id", "locatorPointer": "/locator"}
     },

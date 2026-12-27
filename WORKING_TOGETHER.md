@@ -32,8 +32,10 @@ Links go one way. Characters and corpora know nothing about questions, so you ca
 Every spell, feat, rule or item has one id, and it is the same in both OCJSON and ORRJSON:
 
 ```text
-srd-5.2:spell/shield
+5e-2024:spell/shield
 ```
+
+The part before the colon is the prefix. It says whose rules they are, not where they are printed. Everything in the 2024 core rules has the prefix `5e-2024`, whichever book it is in. To see where a rule is printed, look at its citations. Homebrew and other publishers use prefixes of their own.
 
 | To learn | See |
 | --- | --- |
@@ -84,7 +86,7 @@ A character may own something that has no id, such as a homebrew item or a spell
   "chapter": "Playing the Game",
   "heading": "Ability Checks",
   "page": 10,
-  "ref": { "collection": "rules", "id": "srd-5.2:rule/ability-check" },
+  "ref": { "collection": "rules", "id": "5e-2024:rule/ability-check" },
   "citationId": "phb-play"
 }
 ```
