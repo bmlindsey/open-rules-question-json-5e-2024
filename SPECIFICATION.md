@@ -279,7 +279,7 @@ A citation says where a rule is printed:
 
 | Field | What it holds |
 | --- | --- |
-| `book` | `phb-2024`, `dmg-2024`, `mm-2024`, `srd-5.2.1`, `basic-rules-2024` or an added word. A book also needs a `heading` |
+| `book` | `phb-2024`, `dmg-2024`, `mm-2024`, `basic-rules-2024` or an added word. A book also needs a `heading` |
 | `chapter` | The chapter, as printed |
 | `heading` | The heading exactly as printed, including a tag in brackets |
 | `entry` | The named part under the heading, such as a row of a table or a trait of a species. Use it when the heading covers several |

@@ -23,5 +23,5 @@ With this version, a question can:
 ### Changes to the draft
 
 - Ids from the 2024 core rules now have one prefix, `5e-2024:`. It replaces `srd-5.2:`, `phb-2024:`, `dmg-2024:` and `mm-2024:`. For example, `srd-5.2:rule/ability-check` is now `5e-2024:rule/ability-check`. If your questions, characters or rules lists use the old ids, change the prefix and leave the rest of the id as it is.
-- The book codes in citations, such as `phb-2024`, stay the same.
+- The book code `srd-5.2.1`, for the System Reference Document (SRD), is gone. If a question cites the SRD, cite the same rule in another book instead. The other book codes, such as `phb-2024`, stay the same.
 - The guide now recommends writing questions in your own words.

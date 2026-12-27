@@ -170,8 +170,8 @@
         "pointer": {"$ref": "#/$defs/pointer", "description": "The part of the record that is meant."},
         "assertions": {"$ref": "#/$defs/assertions"},
         "book": {
-          "description": "The book: Player's Handbook, Dungeon Master's Guide, Monster Manual, System Reference Document or Basic Rules. Name any other source as prefix:word.",
-          "anyOf": [{"enum": ["phb-2024", "dmg-2024", "mm-2024", "srd-5.2.1", "basic-rules-2024"]}, {"$ref": "#/$defs/term"}]
+          "description": "The book: Player's Handbook, Dungeon Master's Guide, Monster Manual or Basic Rules. Name any other source as prefix:word.",
+          "anyOf": [{"enum": ["phb-2024", "dmg-2024", "mm-2024", "basic-rules-2024"]}, {"$ref": "#/$defs/term"}]
         },
         "chapter": {"$ref": "#/$defs/text", "description": "Chapter, as printed."},
         "heading": {"$ref": "#/$defs/text", "description": "Nearest heading, as printed, including a tag in brackets."},
@@ -492,8 +492,8 @@
           "anyOf": [{"enum": ["governing", "exception", "supporting"]}, {"$ref": "#/$defs/term"}]
         },
         "book": {
-          "description": "The book: Player's Handbook, Dungeon Master's Guide, Monster Manual, System Reference Document or Basic Rules. Name any other source as prefix:word.",
-          "anyOf": [{"enum": ["phb-2024", "dmg-2024", "mm-2024", "srd-5.2.1", "basic-rules-2024"]}, {"$ref": "#/$defs/term"}]
+          "description": "The book: Player's Handbook, Dungeon Master's Guide, Monster Manual or Basic Rules. Name any other source as prefix:word.",
+          "anyOf": [{"enum": ["phb-2024", "dmg-2024", "mm-2024", "basic-rules-2024"]}, {"$ref": "#/$defs/term"}]
         },
         "chapter": {"$ref": "#/$defs/text", "description": "Chapter, as printed."},
         "heading": {"$ref": "#/$defs/text", "description": "Nearest heading, as printed, including a tag in brackets."},

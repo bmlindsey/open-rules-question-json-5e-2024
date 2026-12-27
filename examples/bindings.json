@@ -29,9 +29,9 @@
       "name": "rules",
       "format": "orrjson",
       "schemaVersion": "0.1.0",
-      "version": "0.1.0-draft.1",
+      "version": "0.1.0-draft.2",
       "license": "MIT",
-      "file": {"path": "data/rules.json", "sha256": "f7ebbbe07c0b18fac0eb61ba944b29c1ef174e72f48708761fd6da4400bb0a7c", "pointer": "/concepts"},
+      "file": {"path": "data/rules.json", "sha256": "5b5a4a8d16cdd038e1e66eed8e2b77601d08324e4a7fa29e2bb84973e10322a8", "pointer": "/concepts"},
       "idPointer": "/id",
       "citations": {"pointer": "/citations", "idPointer": "/id", "locatorPointer": "/locator"}
     },
